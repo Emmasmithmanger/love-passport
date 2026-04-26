@@ -1,0 +1,576 @@
+    <span class="eyebrow">Pakistan ✦ Philippines</span>
+
+    <h1 class="landing-title" id="landingTitle">Our Love Passport</h1>
+
+    <p class="landing-subtitle">
+      From Pakistan to the Philippines, one heartbeat at a time.
+    </p>
+
+    <button class="btn" id="openPassportBtn" type="button">
+      Open Passport
+    </button>
+
+    <p class="landing-note">
+      Made with love, distance, patience, and duas.
+    </p>
+  </div>
+</section>
+
+<!-- =======================================================
+  SCREEN 2: PASSPORT COVER
+======================================================== -->
+<section class="screen" id="coverScreen" aria-labelledby="coverTitle">
+  <div class="cover-wrap">
+    <button class="passport-cover" id="passportCoverBtn" type="button" aria-label="Open the love passport">
+      <div class="cover-content">
+        <div class="cover-top">Republic of Us</div>
+
+        <div>
+          <div class="cover-emblem" aria-hidden="true">
+            <div class="cover-heart">♡</div>
+          </div>
+
+          <h2 class="cover-title" id="coverTitle">Love Passport</h2>
+        </div>
+
+        <div class="cover-bottom">
+          <span data-bind="myCountry">Pakistan</span>
+          <span>✦</span>
+          <span data-bind="herCountry">Philippines</span>
+        </div>
+      </div>
+    </button>
+
+    <p class="cover-hint">
+      Tap the passport cover to enter a small world made only for
+      <span data-bind="herName">[Her Name]</span>.
+    </p>
+  </div>
+</section>
+
+<!-- =======================================================
+  SCREEN 3: PASSPORT BOOK
+======================================================== -->
+<section class="screen book-screen" id="bookScreen" aria-label="Interactive love passport pages">
+  <div class="book-shell">
+    <!-- Personalization panel -->
+    <header class="topbar">
+      <div class="brand-mini">
+        <strong>Interactive Love Passport</strong>
+        <span>
+          Crafted for <span data-bind="herName">[Her Name]</span> by
+          <span data-bind="myName">Your Pakistani Boyfriend</span>
+        </span>
+      </div>
+
+      <details class="settings">
+        <summary>Personalize this passport</summary>
+
+        <div class="settings-grid">
+          <div class="field">
+            <label for="herNameInput">Her name</label>
+            <input id="herNameInput" type="text" placeholder="Example: Maria" autocomplete="name" />
+          </div>
+
+          <div class="field">
+            <label for="myNameInput">My name</label>
+            <input id="myNameInput" type="text" placeholder="Example: Ahmed" autocomplete="name" />
+          </div>
+
+          <div class="field">
+            <label for="anniversaryInput">Anniversary date</label>
+            <input id="anniversaryInput" type="date" />
+          </div>
+
+          <div class="field">
+            <label for="nicknameInput">Special nickname</label>
+            <input id="nicknameInput" type="text" placeholder="Example: Mahal" />
+          </div>
+
+          <div class="field">
+            <label for="myCountryInput">My country</label>
+            <input id="myCountryInput" type="text" value="Pakistan" />
+          </div>
+
+          <div class="field">
+            <label for="herCountryInput">Her country</label>
+            <input id="herCountryInput" type="text" value="Philippines" />
+          </div>
+        </div>
+      </details>
+    </header>
+
+    <section class="passport-stage" id="passportStage" aria-live="polite">
+      <div class="passport-book">
+        <!-- =================================================
+          PAGE 1: IDENTITY PAGE
+        ================================================== -->
+        <article class="passport-page active" data-page="1" aria-labelledby="page1Title">
+          <header class="page-header">
+            <div>
+              <div class="page-kicker">Identity Page</div>
+              <h2 class="page-title" id="page1Title">Passport Holder of My Heart</h2>
+            </div>
+
+            <div class="page-number-stamp">01</div>
+          </header>
+
+          <div class="identity-layout">
+            <aside class="photo-frame" aria-label="CSS-only photo frame">
+              <div class="photo-inner">
+                <div class="initials" id="photoInitials">HN</div>
+              </div>
+
+              <p class="photo-caption">
+                A photo frame without a photo, because even initials can carry a whole universe when the name belongs to you.
+              </p>
+            </aside>
+
+            <section>
+              <div class="identity-grid">
+                <div class="info-cell">
+                  <div class="info-label">Passport holder</div>
+                  <div class="info-value" data-bind="herName">[Her Name]</div>
+                </div>
+
+                <div class="info-cell">
+                  <div class="info-label">Passport no.</div>
+                  <div class="info-value" id="passportNumber">LP-000000</div>
+                </div>
+
+                <div class="info-cell">
+                  <div class="info-label">Issued by</div>
+                  <div class="info-value">
+                    His Heart, <span data-bind="myCountry">Pakistan</span>
+                  </div>
+                </div>
+
+                <div class="info-cell">
+                  <div class="info-label">Nationality</div>
+                  <div class="info-value">Queen of My World</div>
+                </div>
+
+                <div class="info-cell">
+                  <div class="info-label">Destination</div>
+                  <div class="info-value">Forever</div>
+                </div>
+
+                <div class="info-cell">
+                  <div class="info-label">Anniversary</div>
+                  <div class="info-value" data-bind="anniversaryDate">Our special day</div>
+                </div>
+
+                <div class="info-cell full">
+                  <div class="info-label">Official note</div>
+                  <div class="info-value">
+                    This passport is valid for every call, every late-night message,
+                    every quiet prayer, and every future moment we are still becoming brave enough to reach.
+                  </div>
+                </div>
+              </div>
+
+              <div class="machine-line" id="machineLine">
+                LOVE&lt;PASSPORT&lt;PAK&lt;TO&lt;PHL&lt;FOREVER
+              </div>
+            </section>
+          </div>
+        </article>
+
+        <!-- =================================================
+          PAGE 2: DISTANCE PAGE
+        ================================================== -->
+        <article class="passport-page" data-page="2" aria-labelledby="page2Title">
+          <header class="page-header">
+            <div>
+              <div class="page-kicker">Distance Page</div>
+              <h2 class="page-title" id="page2Title">Two Countries, One Direction</h2>
+            </div>
+
+            <div class="page-number-stamp">02</div>
+          </header>
+
+          <p class="lead">
+            The map may place <span data-bind="myCountry">Pakistan</span> and
+            <span data-bind="herCountry">Philippines</span> far apart, but my heart has never measured us by miles.
+            Distance is only the space where patience grows, trust becomes visible, and love learns to travel.
+          </p>
+
+          <div class="distance-map" aria-label="Visual route from Pakistan to Philippines">
+            <svg class="route-svg" viewBox="0 0 900 440" role="img" aria-label="Dotted route line connecting Pakistan and Philippines">
+              <path class="route-path" d="M190 180 C 330 70, 540 120, 700 270" />
+            </svg>
+
+            <div class="travel-heart" aria-hidden="true">💌</div>
+
+            <div class="location-card pk">
+              <div class="pin"><span>PK</span></div>
+              <h3 data-bind="myCountry">Pakistan</h3>
+              <p>Where my duas begin, where the chai is warm, and where I keep hoping for the day I can hold your hand.</p>
+            </div>
+
+            <div class="location-card ph">
+              <div class="pin"><span>PH</span></div>
+              <h3 data-bind="herCountry">Philippines</h3>
+              <p>Where your smile lives, where sunsets feel softer, and where my heart keeps booking one quiet dream at a time.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- =================================================
+          PAGE 3: CULTURAL STAMPS
+        ================================================== -->
+        <article class="passport-page" data-page="3" aria-labelledby="page3Title">
+          <header class="page-header">
+            <div>
+              <div class="page-kicker">Cultural Stamps</div>
+              <h2 class="page-title" id="page3Title">The Little Worlds We Bring to Each Other</h2>
+            </div>
+
+            <div class="page-number-stamp">03</div>
+          </header>
+
+          <p class="lead">
+            Click each stamp. Every one carries a small piece of our worlds: not as stereotypes, but as details we can learn, respect, and share with tenderness.
+          </p>
+
+          <div class="stamp-grid">
+            <button class="cultural-stamp" type="button">
+              <span class="stamp-icon">☕</span>
+              <span class="stamp-title">Pakistan Chai</span>
+              <span class="stamp-text">Warm, patient, and best shared slowly.</span>
+              <span class="revealed-message">One day, I want to make you chai and watch you smile at the first sip.</span>
+            </button>
+
+            <button class="cultural-stamp" type="button">
+              <span class="stamp-icon">🍲</span>
+              <span class="stamp-title">Biryani Promise</span>
+              <span class="stamp-text">A little spice, a lot of comfort.</span>
+              <span class="revealed-message">I will save the best bite for you, even when I pretend I am not hungry.</span>
+            </button>
+
+            <button class="cultural-stamp" type="button">
+              <span class="stamp-icon">🌙</span>
+              <span class="stamp-title">Moonlit Duas</span>
+              <span class="stamp-text">Quiet prayers crossing the night.</span>
+              <span class="revealed-message">Some nights, my prayer is simply that your heart feels safe.</span>
+            </button>
+
+            <button class="cultural-stamp" type="button">
+              <span class="stamp-icon">🍛</span>
+              <span class="stamp-title">Filipino Adobo</span>
+              <span class="stamp-text">Comfort that tastes like home.</span>
+              <span class="revealed-message">I want to learn the food you love, not just taste it, but understand why it feels like home to you.</span>
+            </button>
+
+            <button class="cultural-stamp" type="button">
+              <span class="stamp-icon">🌅</span>
+              <span class="stamp-title">Island Sunset</span>
+              <span class="stamp-text">Soft light, ocean air, quiet hands.</span>
+              <span class="revealed-message">One sunset with you will be worth every difficult night apart.</span>
+            </button>
+
+            <button class="cultural-stamp" type="button">
+              <span class="stamp-icon">🎨</span>
+              <span class="stamp-title">Jeepney Colors</span>
+              <span class="stamp-text">Bright roads, brave hearts, moving forward.</span>
+              <span class="revealed-message">Your world is full of colors I still want to discover beside you.</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- =================================================
+          PAGE 4: PHRASES
+        ================================================== -->
+        <article class="passport-page" data-page="4" aria-labelledby="page4Title">
+          <header class="page-header">
+            <div>
+              <div class="page-kicker">Urdu + Tagalog</div>
+              <h2 class="page-title" id="page4Title">Two Languages, One Feeling</h2>
+            </div>
+
+            <div class="page-number-stamp">04</div>
+          </header>
+
+          <p class="lead">
+            Some words become softer when they travel from one heart to another. These are small phrases, but I mean them with steady love.
+          </p>
+
+          <div class="phrase-wall">
+            <section class="phrase-card">
+              <div class="phrase-lang">Urdu</div>
+              <div class="phrase-main">Meri jaan</div>
+              <div class="phrase-translation">My life / my dearest one.</div>
+            </section>
+
+            <section class="phrase-card">
+              <div class="phrase-lang">Urdu</div>
+              <div class="phrase-main">Tum meri dua ho</div>
+              <div class="phrase-translation">You are my prayer.</div>
+            </section>
+
+            <section class="phrase-card">
+              <div class="phrase-lang">Tagalog</div>
+              <div class="phrase-main">Mahal kita</div>
+              <div class="phrase-translation">I love you.</div>
+            </section>
+
+            <section class="phrase-card">
+              <div class="phrase-lang">Tagalog</div>
+              <div class="phrase-main">Ikaw ang pahinga ko</div>
+              <div class="phrase-translation">You are my rest / my peace.</div>
+            </section>
+          </div>
+
+          <div class="random-phrase-box">
+            <button class="btn ghost" id="randomPhraseBtn" type="button">
+              Show me a phrase
+            </button>
+
+            <div class="random-output" id="randomPhraseOutput">
+              Tap the button for a small message in Urdu or Tagalog.
+            </div>
+          </div>
+        </article>
+
+        <!-- =================================================
+          PAGE 5: OPEN WHEN LETTERS
+        ================================================== -->
+        <article class="passport-page" data-page="5" aria-labelledby="page5Title">
+          <header class="page-header">
+            <div>
+              <div class="page-kicker">Open When Letters</div>
+              <h2 class="page-title" id="page5Title">For the Moments I Cannot Physically Be There</h2>
+            </div>
+
+            <div class="page-number-stamp">05</div>
+          </header>
+
+          <p class="lead">
+            These are not perfect answers. They are small places to rest your heart until my arms can do that job properly.
+          </p>
+
+          <div class="envelope-grid">
+            <button class="envelope" type="button" data-letter="miss">
+              <span class="envelope-content">
+                <span class="envelope-icon">✉️</span>
+                <strong>Open when you miss me</strong>
+              </span>
+            </button>
+
+            <button class="envelope" type="button" data-letter="alone">
+              <span class="envelope-content">
+                <span class="envelope-icon">✉️</span>
+                <strong>Open when you feel alone</strong>
+              </span>
+            </button>
+
+            <button class="envelope" type="button" data-letter="morning">
+              <span class="envelope-content">
+                <span class="envelope-icon">✉️</span>
+                <strong>Open when you wake up</strong>
+              </span>
+            </button>
+
+            <button class="envelope" type="button" data-letter="argue">
+              <span class="envelope-content">
+                <span class="envelope-icon">✉️</span>
+                <strong>Open when we argue</strong>
+              </span>
+            </button>
+
+            <button class="envelope" type="button" data-letter="reassurance">
+              <span class="envelope-content">
+                <span class="envelope-icon">✉️</span>
+                <strong>Open when you need reassurance</strong>
+              </span>
+            </button>
+
+            <button class="envelope" type="button" data-letter="future">
+              <span class="envelope-content">
+                <span class="envelope-icon">✉️</span>
+                <strong>Open when you imagine our future</strong>
+              </span>
+            </button>
+          </div>
+        </article>
+
+        <!-- =================================================
+          PAGE 6: FUTURE STAMPS
+        ================================================== -->
+        <article class="passport-page" data-page="6" aria-labelledby="page6Title">
+          <header class="page-header">
+            <div>
+              <div class="page-kicker">Future Stamps</div>
+              <h2 class="page-title" id="page6Title">Reserved for Memories We Have Not Lived Yet</h2>
+            </div>
+
+            <div class="page-number-stamp">06</div>
+          </header>
+
+          <p class="lead">
+            These stamps are locked because they belong to days still waiting for us. Click one and let it remind you: not everything delayed is denied.
+          </p>
+
+          <div class="stamp-grid">
+            <button class="future-stamp locked" type="button" data-future="First airport hug">
+              <span class="lock-mark">🔒</span>
+              <span class="stamp-icon">🛬</span>
+              <span class="stamp-title">First airport hug</span>
+              <span class="stamp-text">The moment distance finally runs out of power.</span>
+            </button>
+
+            <button class="future-stamp locked" type="button" data-future="First meal together">
+              <span class="lock-mark">🔒</span>
+              <span class="stamp-icon">🍽️</span>
+              <span class="stamp-title">First meal together</span>
+              <span class="stamp-text">No screen between us, just food, laughter, and real eye contact.</span>
+            </button>
+
+            <button class="future-stamp locked" type="button" data-future="First walk together">
+              <span class="lock-mark">🔒</span>
+              <span class="stamp-icon">🚶</span>
+              <span class="stamp-title">First walk together</span>
+              <span class="stamp-text">A simple walk that will feel like a whole chapter.</span>
+            </button>
+
+            <button class="future-stamp locked" type="button" data-future="First Eid together">
+              <span class="lock-mark">🔒</span>
+              <span class="stamp-icon">🌙</span>
+              <span class="stamp-title">First Eid together</span>
+              <span class="stamp-text">A prayer, a smile, and a celebration with you near me.</span>
+            </button>
+
+            <button class="future-stamp locked" type="button" data-future="First Philippines sunset together">
+              <span class="lock-mark">🔒</span>
+              <span class="stamp-icon">🌅</span>
+              <span class="stamp-title">First Philippines sunset</span>
+              <span class="stamp-text">The sky doing what my heart does when I think of you.</span>
+            </button>
+
+            <button class="future-stamp locked" type="button" data-future="First Pakistan chai together">
+              <span class="lock-mark">🔒</span>
+              <span class="stamp-icon">☕</span>
+              <span class="stamp-title">First Pakistan chai</span>
+              <span class="stamp-text">A cup of warmth in the country where my love learned your name.</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- =================================================
+          PAGE 7: PROMISE PAGE
+        ================================================== -->
+        <article class="passport-page" data-page="7" aria-labelledby="page7Title">
+          <header class="page-header">
+            <div>
+              <div class="page-kicker">Promise Page</div>
+              <h2 class="page-title" id="page7Title">Seven Promises I Want to Keep Calmly</h2>
+            </div>
+
+            <div class="page-number-stamp">07</div>
+          </header>
+
+          <p class="lead">
+            Love is not only what we say when everything is easy. It is what we practice when life becomes busy, distance feels heavy, and both hearts still deserve care.
+          </p>
+
+          <div class="promise-list" id="promiseList">
+            <div class="promise-item">
+              <div>
+                <strong>Patience</strong>
+                <span>I promise to remember that distance can make emotions louder, so I will answer you with gentleness, not ego.</span>
+              </div>
+            </div>
+
+            <div class="promise-item">
+              <div>
+                <strong>Loyalty</strong>
+                <span>I promise to protect the trust between us, even in rooms where you are not present.</span>
+              </div>
+            </div>
+
+            <div class="promise-item">
+              <div>
+                <strong>Communication</strong>
+                <span>I promise not to make you guess my heart. I will speak clearly, listen fully, and repair quickly.</span>
+              </div>
+            </div>
+
+            <div class="promise-item">
+              <div>
+                <strong>Respect</strong>
+                <span>I promise to respect your feelings, your culture, your pace, your dreams, and the person you are becoming.</span>
+              </div>
+            </div>
+
+            <div class="promise-item">
+              <div>
+                <strong>Effort</strong>
+                <span>I promise to show up in ways that matter, not only with words, but with consistency.</span>
+              </div>
+            </div>
+
+            <div class="promise-item">
+              <div>
+                <strong>Faith</strong>
+                <span>I promise to keep making dua for us, for your peace, for my patience, and for a future that is good for both of us.</span>
+              </div>
+            </div>
+
+            <div class="promise-item">
+              <div>
+                <strong>Choosing you every day</strong>
+                <span>I promise that love will not be a mood for me. It will be a decision I keep making with care.</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- =================================================
+          PAGE 8: FINAL PAGE
+        ================================================== -->
+        <article class="passport-page" data-page="8" aria-labelledby="page8Title">
+          <header class="page-header">
+            <div>
+              <div class="page-kicker">Final Page</div>
+              <h2 class="page-title" id="page8Title">Arrival Stamp</h2>
+            </div>
+
+            <div class="page-number-stamp">08</div>
+          </header>
+
+          <section class="final-card">
+            <div>
+              <div class="final-message">
+                No matter how many borders, time zones, or miles stand between us, my heart still knows exactly where home is.
+              </div>
+
+              <div class="final-actions">
+                <button class="btn" id="sealPassportBtn" type="button">
+                  Seal This Passport
+                </button>
+              </div>
+
+              <div class="golden-seal" id="goldenSeal" aria-live="polite">
+                <strong>Valid until forever</strong>
+              </div>
+            </div>
+          </section>
+        </article>
+      </div>
+    </section>
+
+    <!-- Navigation controls -->
+    <nav class="nav-bar" aria-label="Passport page navigation">
+      <button class="btn secondary" id="prevBtn" type="button">Previous</button>
+
+      <div class="nav-center">
+        <div class="page-indicator" id="pageIndicator">Page 1 of 8</div>
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </div>
+
+      <button class="btn secondary" id="nextBtn" type="button">Next</button>
+    </nav>
+  </div>
+</section>
