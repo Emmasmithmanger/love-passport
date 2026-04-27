@@ -1,576 +1,1493 @@
-    <span class="eyebrow">Pakistan ✦ Philippines</span>
-
-    <h1 class="landing-title" id="landingTitle">Our Love Passport</h1>
-
-    <p class="landing-subtitle">
-      From Pakistan to the Philippines, one heartbeat at a time.
-    </p>
-
-    <button class="btn" id="openPassportBtn" type="button">
-      Open Passport
-    </button>
-
-    <p class="landing-note">
-      Made with love, distance, patience, and duas.
-    </p>
-  </div>
-</section>
-
-<!-- =======================================================
-  SCREEN 2: PASSPORT COVER
-======================================================== -->
-<section class="screen" id="coverScreen" aria-labelledby="coverTitle">
-  <div class="cover-wrap">
-    <button class="passport-cover" id="passportCoverBtn" type="button" aria-label="Open the love passport">
-      <div class="cover-content">
-        <div class="cover-top">Republic of Us</div>
-
-        <div>
-          <div class="cover-emblem" aria-hidden="true">
-            <div class="cover-heart">♡</div>
-          </div>
-
-          <h2 class="cover-title" id="coverTitle">Love Passport</h2>
-        </div>
-
-        <div class="cover-bottom">
-          <span data-bind="myCountry">Pakistan</span>
-          <span>✦</span>
-          <span data-bind="herCountry">Philippines</span>
-        </div>
-      </div>
-    </button>
-
-    <p class="cover-hint">
-      Tap the passport cover to enter a small world made only for
-      <span data-bind="herName">[Her Name]</span>.
-    </p>
-  </div>
-</section>
-
-<!-- =======================================================
-  SCREEN 3: PASSPORT BOOK
-======================================================== -->
-<section class="screen book-screen" id="bookScreen" aria-label="Interactive love passport pages">
-  <div class="book-shell">
-    <!-- Personalization panel -->
-    <header class="topbar">
-      <div class="brand-mini">
-        <strong>Interactive Love Passport</strong>
-        <span>
-          Crafted for <span data-bind="herName">[Her Name]</span> by
-          <span data-bind="myName">Your Pakistani Boyfriend</span>
-        </span>
-      </div>
-
-      <details class="settings">
-        <summary>Personalize this passport</summary>
-
-        <div class="settings-grid">
-          <div class="field">
-            <label for="herNameInput">Her name</label>
-            <input id="herNameInput" type="text" placeholder="Example: Maria" autocomplete="name" />
-          </div>
-
-          <div class="field">
-            <label for="myNameInput">My name</label>
-            <input id="myNameInput" type="text" placeholder="Example: Ahmed" autocomplete="name" />
-          </div>
-
-          <div class="field">
-            <label for="anniversaryInput">Anniversary date</label>
-            <input id="anniversaryInput" type="date" />
-          </div>
-
-          <div class="field">
-            <label for="nicknameInput">Special nickname</label>
-            <input id="nicknameInput" type="text" placeholder="Example: Mahal" />
-          </div>
-
-          <div class="field">
-            <label for="myCountryInput">My country</label>
-            <input id="myCountryInput" type="text" value="Pakistan" />
-          </div>
-
-          <div class="field">
-            <label for="herCountryInput">Her country</label>
-            <input id="herCountryInput" type="text" value="Philippines" />
-          </div>
-        </div>
-      </details>
-    </header>
-
-    <section class="passport-stage" id="passportStage" aria-live="polite">
-      <div class="passport-book">
-        <!-- =================================================
-          PAGE 1: IDENTITY PAGE
-        ================================================== -->
-        <article class="passport-page active" data-page="1" aria-labelledby="page1Title">
-          <header class="page-header">
-            <div>
-              <div class="page-kicker">Identity Page</div>
-              <h2 class="page-title" id="page1Title">Passport Holder of My Heart</h2>
-            </div>
-
-            <div class="page-number-stamp">01</div>
-          </header>
-
-          <div class="identity-layout">
-            <aside class="photo-frame" aria-label="CSS-only photo frame">
-              <div class="photo-inner">
-                <div class="initials" id="photoInitials">HN</div>
-              </div>
-
-              <p class="photo-caption">
-                A photo frame without a photo, because even initials can carry a whole universe when the name belongs to you.
-              </p>
-            </aside>
-
-            <section>
-              <div class="identity-grid">
-                <div class="info-cell">
-                  <div class="info-label">Passport holder</div>
-                  <div class="info-value" data-bind="herName">[Her Name]</div>
-                </div>
-
-                <div class="info-cell">
-                  <div class="info-label">Passport no.</div>
-                  <div class="info-value" id="passportNumber">LP-000000</div>
-                </div>
-
-                <div class="info-cell">
-                  <div class="info-label">Issued by</div>
-                  <div class="info-value">
-                    His Heart, <span data-bind="myCountry">Pakistan</span>
-                  </div>
-                </div>
-
-                <div class="info-cell">
-                  <div class="info-label">Nationality</div>
-                  <div class="info-value">Queen of My World</div>
-                </div>
-
-                <div class="info-cell">
-                  <div class="info-label">Destination</div>
-                  <div class="info-value">Forever</div>
-                </div>
-
-                <div class="info-cell">
-                  <div class="info-label">Anniversary</div>
-                  <div class="info-value" data-bind="anniversaryDate">Our special day</div>
-                </div>
-
-                <div class="info-cell full">
-                  <div class="info-label">Official note</div>
-                  <div class="info-value">
-                    This passport is valid for every call, every late-night message,
-                    every quiet prayer, and every future moment we are still becoming brave enough to reach.
-                  </div>
-                </div>
-              </div>
-
-              <div class="machine-line" id="machineLine">
-                LOVE&lt;PASSPORT&lt;PAK&lt;TO&lt;PHL&lt;FOREVER
-              </div>
-            </section>
-          </div>
-        </article>
-
-        <!-- =================================================
-          PAGE 2: DISTANCE PAGE
-        ================================================== -->
-        <article class="passport-page" data-page="2" aria-labelledby="page2Title">
-          <header class="page-header">
-            <div>
-              <div class="page-kicker">Distance Page</div>
-              <h2 class="page-title" id="page2Title">Two Countries, One Direction</h2>
-            </div>
-
-            <div class="page-number-stamp">02</div>
-          </header>
-
-          <p class="lead">
-            The map may place <span data-bind="myCountry">Pakistan</span> and
-            <span data-bind="herCountry">Philippines</span> far apart, but my heart has never measured us by miles.
-            Distance is only the space where patience grows, trust becomes visible, and love learns to travel.
-          </p>
-
-          <div class="distance-map" aria-label="Visual route from Pakistan to Philippines">
-            <svg class="route-svg" viewBox="0 0 900 440" role="img" aria-label="Dotted route line connecting Pakistan and Philippines">
-              <path class="route-path" d="M190 180 C 330 70, 540 120, 700 270" />
-            </svg>
-
-            <div class="travel-heart" aria-hidden="true">💌</div>
-
-            <div class="location-card pk">
-              <div class="pin"><span>PK</span></div>
-              <h3 data-bind="myCountry">Pakistan</h3>
-              <p>Where my duas begin, where the chai is warm, and where I keep hoping for the day I can hold your hand.</p>
-            </div>
-
-            <div class="location-card ph">
-              <div class="pin"><span>PH</span></div>
-              <h3 data-bind="herCountry">Philippines</h3>
-              <p>Where your smile lives, where sunsets feel softer, and where my heart keeps booking one quiet dream at a time.</p>
-            </div>
-          </div>
-        </article>
-
-        <!-- =================================================
-          PAGE 3: CULTURAL STAMPS
-        ================================================== -->
-        <article class="passport-page" data-page="3" aria-labelledby="page3Title">
-          <header class="page-header">
-            <div>
-              <div class="page-kicker">Cultural Stamps</div>
-              <h2 class="page-title" id="page3Title">The Little Worlds We Bring to Each Other</h2>
-            </div>
-
-            <div class="page-number-stamp">03</div>
-          </header>
-
-          <p class="lead">
-            Click each stamp. Every one carries a small piece of our worlds: not as stereotypes, but as details we can learn, respect, and share with tenderness.
-          </p>
-
-          <div class="stamp-grid">
-            <button class="cultural-stamp" type="button">
-              <span class="stamp-icon">☕</span>
-              <span class="stamp-title">Pakistan Chai</span>
-              <span class="stamp-text">Warm, patient, and best shared slowly.</span>
-              <span class="revealed-message">One day, I want to make you chai and watch you smile at the first sip.</span>
-            </button>
-
-            <button class="cultural-stamp" type="button">
-              <span class="stamp-icon">🍲</span>
-              <span class="stamp-title">Biryani Promise</span>
-              <span class="stamp-text">A little spice, a lot of comfort.</span>
-              <span class="revealed-message">I will save the best bite for you, even when I pretend I am not hungry.</span>
-            </button>
-
-            <button class="cultural-stamp" type="button">
-              <span class="stamp-icon">🌙</span>
-              <span class="stamp-title">Moonlit Duas</span>
-              <span class="stamp-text">Quiet prayers crossing the night.</span>
-              <span class="revealed-message">Some nights, my prayer is simply that your heart feels safe.</span>
-            </button>
-
-            <button class="cultural-stamp" type="button">
-              <span class="stamp-icon">🍛</span>
-              <span class="stamp-title">Filipino Adobo</span>
-              <span class="stamp-text">Comfort that tastes like home.</span>
-              <span class="revealed-message">I want to learn the food you love, not just taste it, but understand why it feels like home to you.</span>
-            </button>
-
-            <button class="cultural-stamp" type="button">
-              <span class="stamp-icon">🌅</span>
-              <span class="stamp-title">Island Sunset</span>
-              <span class="stamp-text">Soft light, ocean air, quiet hands.</span>
-              <span class="revealed-message">One sunset with you will be worth every difficult night apart.</span>
-            </button>
-
-            <button class="cultural-stamp" type="button">
-              <span class="stamp-icon">🎨</span>
-              <span class="stamp-title">Jeepney Colors</span>
-              <span class="stamp-text">Bright roads, brave hearts, moving forward.</span>
-              <span class="revealed-message">Your world is full of colors I still want to discover beside you.</span>
-            </button>
-          </div>
-        </article>
-
-        <!-- =================================================
-          PAGE 4: PHRASES
-        ================================================== -->
-        <article class="passport-page" data-page="4" aria-labelledby="page4Title">
-          <header class="page-header">
-            <div>
-              <div class="page-kicker">Urdu + Tagalog</div>
-              <h2 class="page-title" id="page4Title">Two Languages, One Feeling</h2>
-            </div>
-
-            <div class="page-number-stamp">04</div>
-          </header>
-
-          <p class="lead">
-            Some words become softer when they travel from one heart to another. These are small phrases, but I mean them with steady love.
-          </p>
-
-          <div class="phrase-wall">
-            <section class="phrase-card">
-              <div class="phrase-lang">Urdu</div>
-              <div class="phrase-main">Meri jaan</div>
-              <div class="phrase-translation">My life / my dearest one.</div>
-            </section>
-
-            <section class="phrase-card">
-              <div class="phrase-lang">Urdu</div>
-              <div class="phrase-main">Tum meri dua ho</div>
-              <div class="phrase-translation">You are my prayer.</div>
-            </section>
-
-            <section class="phrase-card">
-              <div class="phrase-lang">Tagalog</div>
-              <div class="phrase-main">Mahal kita</div>
-              <div class="phrase-translation">I love you.</div>
-            </section>
-
-            <section class="phrase-card">
-              <div class="phrase-lang">Tagalog</div>
-              <div class="phrase-main">Ikaw ang pahinga ko</div>
-              <div class="phrase-translation">You are my rest / my peace.</div>
-            </section>
-          </div>
-
-          <div class="random-phrase-box">
-            <button class="btn ghost" id="randomPhraseBtn" type="button">
-              Show me a phrase
-            </button>
-
-            <div class="random-output" id="randomPhraseOutput">
-              Tap the button for a small message in Urdu or Tagalog.
-            </div>
-          </div>
-        </article>
-
-        <!-- =================================================
-          PAGE 5: OPEN WHEN LETTERS
-        ================================================== -->
-        <article class="passport-page" data-page="5" aria-labelledby="page5Title">
-          <header class="page-header">
-            <div>
-              <div class="page-kicker">Open When Letters</div>
-              <h2 class="page-title" id="page5Title">For the Moments I Cannot Physically Be There</h2>
-            </div>
-
-            <div class="page-number-stamp">05</div>
-          </header>
-
-          <p class="lead">
-            These are not perfect answers. They are small places to rest your heart until my arms can do that job properly.
-          </p>
-
-          <div class="envelope-grid">
-            <button class="envelope" type="button" data-letter="miss">
-              <span class="envelope-content">
-                <span class="envelope-icon">✉️</span>
-                <strong>Open when you miss me</strong>
-              </span>
-            </button>
-
-            <button class="envelope" type="button" data-letter="alone">
-              <span class="envelope-content">
-                <span class="envelope-icon">✉️</span>
-                <strong>Open when you feel alone</strong>
-              </span>
-            </button>
-
-            <button class="envelope" type="button" data-letter="morning">
-              <span class="envelope-content">
-                <span class="envelope-icon">✉️</span>
-                <strong>Open when you wake up</strong>
-              </span>
-            </button>
-
-            <button class="envelope" type="button" data-letter="argue">
-              <span class="envelope-content">
-                <span class="envelope-icon">✉️</span>
-                <strong>Open when we argue</strong>
-              </span>
-            </button>
-
-            <button class="envelope" type="button" data-letter="reassurance">
-              <span class="envelope-content">
-                <span class="envelope-icon">✉️</span>
-                <strong>Open when you need reassurance</strong>
-              </span>
-            </button>
-
-            <button class="envelope" type="button" data-letter="future">
-              <span class="envelope-content">
-                <span class="envelope-icon">✉️</span>
-                <strong>Open when you imagine our future</strong>
-              </span>
-            </button>
-          </div>
-        </article>
-
-        <!-- =================================================
-          PAGE 6: FUTURE STAMPS
-        ================================================== -->
-        <article class="passport-page" data-page="6" aria-labelledby="page6Title">
-          <header class="page-header">
-            <div>
-              <div class="page-kicker">Future Stamps</div>
-              <h2 class="page-title" id="page6Title">Reserved for Memories We Have Not Lived Yet</h2>
-            </div>
-
-            <div class="page-number-stamp">06</div>
-          </header>
-
-          <p class="lead">
-            These stamps are locked because they belong to days still waiting for us. Click one and let it remind you: not everything delayed is denied.
-          </p>
-
-          <div class="stamp-grid">
-            <button class="future-stamp locked" type="button" data-future="First airport hug">
-              <span class="lock-mark">🔒</span>
-              <span class="stamp-icon">🛬</span>
-              <span class="stamp-title">First airport hug</span>
-              <span class="stamp-text">The moment distance finally runs out of power.</span>
-            </button>
-
-            <button class="future-stamp locked" type="button" data-future="First meal together">
-              <span class="lock-mark">🔒</span>
-              <span class="stamp-icon">🍽️</span>
-              <span class="stamp-title">First meal together</span>
-              <span class="stamp-text">No screen between us, just food, laughter, and real eye contact.</span>
-            </button>
-
-            <button class="future-stamp locked" type="button" data-future="First walk together">
-              <span class="lock-mark">🔒</span>
-              <span class="stamp-icon">🚶</span>
-              <span class="stamp-title">First walk together</span>
-              <span class="stamp-text">A simple walk that will feel like a whole chapter.</span>
-            </button>
-
-            <button class="future-stamp locked" type="button" data-future="First Eid together">
-              <span class="lock-mark">🔒</span>
-              <span class="stamp-icon">🌙</span>
-              <span class="stamp-title">First Eid together</span>
-              <span class="stamp-text">A prayer, a smile, and a celebration with you near me.</span>
-            </button>
-
-            <button class="future-stamp locked" type="button" data-future="First Philippines sunset together">
-              <span class="lock-mark">🔒</span>
-              <span class="stamp-icon">🌅</span>
-              <span class="stamp-title">First Philippines sunset</span>
-              <span class="stamp-text">The sky doing what my heart does when I think of you.</span>
-            </button>
-
-            <button class="future-stamp locked" type="button" data-future="First Pakistan chai together">
-              <span class="lock-mark">🔒</span>
-              <span class="stamp-icon">☕</span>
-              <span class="stamp-title">First Pakistan chai</span>
-              <span class="stamp-text">A cup of warmth in the country where my love learned your name.</span>
-            </button>
-          </div>
-        </article>
-
-        <!-- =================================================
-          PAGE 7: PROMISE PAGE
-        ================================================== -->
-        <article class="passport-page" data-page="7" aria-labelledby="page7Title">
-          <header class="page-header">
-            <div>
-              <div class="page-kicker">Promise Page</div>
-              <h2 class="page-title" id="page7Title">Seven Promises I Want to Keep Calmly</h2>
-            </div>
-
-            <div class="page-number-stamp">07</div>
-          </header>
-
-          <p class="lead">
-            Love is not only what we say when everything is easy. It is what we practice when life becomes busy, distance feels heavy, and both hearts still deserve care.
-          </p>
-
-          <div class="promise-list" id="promiseList">
-            <div class="promise-item">
-              <div>
-                <strong>Patience</strong>
-                <span>I promise to remember that distance can make emotions louder, so I will answer you with gentleness, not ego.</span>
-              </div>
-            </div>
-
-            <div class="promise-item">
-              <div>
-                <strong>Loyalty</strong>
-                <span>I promise to protect the trust between us, even in rooms where you are not present.</span>
-              </div>
-            </div>
-
-            <div class="promise-item">
-              <div>
-                <strong>Communication</strong>
-                <span>I promise not to make you guess my heart. I will speak clearly, listen fully, and repair quickly.</span>
-              </div>
-            </div>
-
-            <div class="promise-item">
-              <div>
-                <strong>Respect</strong>
-                <span>I promise to respect your feelings, your culture, your pace, your dreams, and the person you are becoming.</span>
-              </div>
-            </div>
-
-            <div class="promise-item">
-              <div>
-                <strong>Effort</strong>
-                <span>I promise to show up in ways that matter, not only with words, but with consistency.</span>
-              </div>
-            </div>
-
-            <div class="promise-item">
-              <div>
-                <strong>Faith</strong>
-                <span>I promise to keep making dua for us, for your peace, for my patience, and for a future that is good for both of us.</span>
-              </div>
-            </div>
-
-            <div class="promise-item">
-              <div>
-                <strong>Choosing you every day</strong>
-                <span>I promise that love will not be a mood for me. It will be a decision I keep making with care.</span>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- =================================================
-          PAGE 8: FINAL PAGE
-        ================================================== -->
-        <article class="passport-page" data-page="8" aria-labelledby="page8Title">
-          <header class="page-header">
-            <div>
-              <div class="page-kicker">Final Page</div>
-              <h2 class="page-title" id="page8Title">Arrival Stamp</h2>
-            </div>
-
-            <div class="page-number-stamp">08</div>
-          </header>
-
-          <section class="final-card">
-            <div>
-              <div class="final-message">
-                No matter how many borders, time zones, or miles stand between us, my heart still knows exactly where home is.
-              </div>
-
-              <div class="final-actions">
-                <button class="btn" id="sealPassportBtn" type="button">
-                  Seal This Passport
-                </button>
-              </div>
-
-              <div class="golden-seal" id="goldenSeal" aria-live="polite">
-                <strong>Valid until forever</strong>
-              </div>
-            </div>
-          </section>
-        </article>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Love Passport</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --green: #063d2b;
+      --deep-green: #03261b;
+      --gold: #d9aa45;
+      --soft-gold: #f5d88c;
+      --cream: #fff4dc;
+      --paper: #f7ead0;
+      --rose: #cf6f7f;
+      --navy: #101d35;
+      --orange: #d9823b;
+      --text: #2f271f;
+      --muted: #75695c;
+      --white: #ffffff;
+      --shadow: 0 24px 70px rgba(0, 0, 0, 0.28);
+      --radius: 28px;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      overflow-x: hidden;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(217, 170, 69, 0.26), transparent 26%),
+        radial-gradient(circle at 85% 15%, rgba(207, 111, 127, 0.22), transparent 28%),
+        linear-gradient(135deg, #061f1b, #0d1b34 48%, #422215);
+    }
+
+    button,
+    input {
+      font: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      border: 0;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .sky-effects {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .star {
+      position: absolute;
+      width: 3px;
+      height: 3px;
+      background: rgba(255, 232, 170, 0.9);
+      border-radius: 50%;
+      animation: twinkle 3s infinite ease-in-out;
+    }
+
+    .heart {
+      position: absolute;
+      color: rgba(255, 210, 215, 0.55);
+      font-size: 18px;
+      animation: floatUp 9s linear infinite;
+    }
+
+    @keyframes twinkle {
+      0%, 100% {
+        opacity: 0.25;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 1;
+        transform: scale(1.8);
+      }
+    }
+
+    @keyframes floatUp {
+      from {
+        transform: translateY(110vh) rotate(0deg);
+        opacity: 0;
+      }
+
+      12% {
+        opacity: 1;
+      }
+
+      to {
+        transform: translateY(-20vh) rotate(20deg);
+        opacity: 0;
+      }
+    }
+
+    .app {
+      position: relative;
+      z-index: 1;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px;
+    }
+
+    .screen {
+      width: min(1120px, 100%);
+      min-height: 720px;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      animation: fadeIn 0.6s ease both;
+    }
+
+    .screen.active {
+      display: flex;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .landing-card {
+      width: min(760px, 100%);
+      text-align: center;
+      padding: 70px 40px;
+      border-radius: var(--radius);
+      color: var(--cream);
+      background:
+        linear-gradient(135deg, rgba(255,255,255,0.16), rgba(255,255,255,0.04)),
+        rgba(5, 34, 28, 0.72);
+      border: 1px solid rgba(255, 231, 170, 0.32);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(18px);
+    }
+
+    .landing-badge {
+      display: inline-flex;
+      gap: 10px;
+      align-items: center;
+      padding: 10px 18px;
+      margin-bottom: 24px;
+      border-radius: 999px;
+      color: var(--soft-gold);
+      border: 1px solid rgba(245, 216, 140, 0.45);
+      background: rgba(0, 0, 0, 0.16);
+      font-size: 14px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .landing-card h1 {
+      font-size: clamp(42px, 8vw, 86px);
+      line-height: 0.95;
+      margin-bottom: 22px;
+      letter-spacing: -0.05em;
+    }
+
+    .landing-card p {
+      font-size: clamp(17px, 2.4vw, 22px);
+      color: rgba(255, 244, 220, 0.86);
+      max-width: 620px;
+      margin: 0 auto 18px;
+    }
+
+    .small-note {
+      color: rgba(255, 244, 220, 0.68);
+      font-size: 14px;
+      margin-bottom: 34px;
+    }
+
+    .primary-btn {
+      padding: 15px 26px;
+      border-radius: 999px;
+      color: #1c160d;
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--soft-gold), var(--gold));
+      box-shadow: 0 15px 35px rgba(217, 170, 69, 0.28);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .primary-btn:hover,
+    .primary-btn:focus {
+      transform: translateY(-3px);
+      box-shadow: 0 22px 45px rgba(217, 170, 69, 0.38);
+      outline: none;
+    }
+
+    .cover-wrap {
+      perspective: 1100px;
+    }
+
+    .passport-cover {
+      width: min(420px, 88vw);
+      aspect-ratio: 0.7 / 1;
+      padding: 34px;
+      border-radius: 24px;
+      color: var(--soft-gold);
+      text-align: center;
+      background:
+        radial-gradient(circle at 30% 20%, rgba(255,255,255,0.08), transparent 22%),
+        repeating-linear-gradient(45deg, rgba(255,255,255,0.025) 0 2px, transparent 2px 8px),
+        linear-gradient(145deg, #073823, #031f18);
+      border: 4px solid rgba(217, 170, 69, 0.85);
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transform-style: preserve-3d;
+      transition: transform 0.55s ease;
+    }
+
+    .passport-cover:hover {
+      transform: rotateY(-9deg) rotateX(4deg);
+    }
+
+    .cover-top {
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      font-weight: 800;
+      font-size: 14px;
+    }
+
+    .cover-title {
+      font-size: clamp(34px, 7vw, 54px);
+      line-height: 1;
+      letter-spacing: -0.04em;
+    }
+
+    .cover-seal {
+      width: 150px;
+      height: 150px;
+      margin: 0 auto;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      border: 3px double var(--gold);
+      box-shadow: inset 0 0 0 12px rgba(217, 170, 69, 0.12);
+      font-size: 58px;
+      animation: sealPulse 3s infinite ease-in-out;
+    }
+
+    @keyframes sealPulse {
+      50% {
+        transform: scale(1.04);
+        box-shadow: inset 0 0 0 16px rgba(217, 170, 69, 0.16);
+      }
+    }
+
+    .cover-bottom {
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      opacity: 0.9;
+    }
+
+    .passport-area {
+      width: min(1060px, 100%);
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .settings-toggle,
+    .nav-btn,
+    .ghost-btn {
+      padding: 11px 16px;
+      border-radius: 999px;
+      color: var(--cream);
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      backdrop-filter: blur(10px);
+      transition: 0.25s ease;
+    }
+
+    .settings-toggle:hover,
+    .nav-btn:hover,
+    .ghost-btn:hover {
+      background: rgba(255, 255, 255, 0.2);
+      transform: translateY(-2px);
+    }
+
+    .page-indicator {
+      color: var(--cream);
+      font-weight: 700;
+      opacity: 0.86;
+    }
+
+    .settings-panel {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      padding: 16px;
+      border-radius: 22px;
+      background: rgba(255, 244, 220, 0.12);
+      border: 1px solid rgba(255, 244, 220, 0.2);
+      backdrop-filter: blur(14px);
+    }
+
+    .field label {
+      display: block;
+      color: var(--cream);
+      font-size: 12px;
+      margin-bottom: 5px;
+      opacity: 0.82;
+    }
+
+    .field input {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,0.2);
+      background: rgba(255,255,255,0.12);
+      color: var(--cream);
+      outline: none;
+    }
+
+    .book {
+      min-height: 560px;
+      position: relative;
+      border-radius: 34px;
+      padding: 34px;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 18% 16%, rgba(217, 170, 69, 0.18), transparent 30%),
+        linear-gradient(135deg, #fff5df, #ecd7ae);
+      box-shadow: var(--shadow);
+    }
+
+    .book::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(95, 70, 35, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(95, 70, 35, 0.035) 1px, transparent 1px);
+      background-size: 18px 18px;
+      pointer-events: none;
+    }
+
+    .passport-page {
+      position: relative;
+      z-index: 1;
+      display: none;
+      animation: pageSlide 0.42s ease both;
+    }
+
+    .passport-page.active {
+      display: block;
+    }
+
+    @keyframes pageSlide {
+      from {
+        opacity: 0;
+        transform: translateX(18px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .page-title {
+      font-size: clamp(28px, 5vw, 48px);
+      color: var(--green);
+      letter-spacing: -0.04em;
+      margin-bottom: 12px;
+    }
+
+    .page-subtitle {
+      color: var(--muted);
+      max-width: 720px;
+      font-size: 17px;
+      margin-bottom: 24px;
+      line-height: 1.65;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .paper-card {
+      border-radius: 24px;
+      padding: 24px;
+      background: rgba(255,255,255,0.5);
+      border: 1px solid rgba(88, 61, 25, 0.12);
+      box-shadow: 0 16px 38px rgba(60, 39, 14, 0.1);
+    }
+
+    .identity-card {
+      display: grid;
+      grid-template-columns: 190px 1fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .photo-frame {
+      min-height: 230px;
+      border-radius: 24px;
+      display: grid;
+      place-items: center;
+      color: var(--soft-gold);
+      font-size: 58px;
+      font-weight: 900;
+      background:
+        radial-gradient(circle at center, rgba(217,170,69,0.18), transparent 44%),
+        linear-gradient(145deg, var(--navy), var(--green));
+      border: 8px solid rgba(255,255,255,0.55);
+      box-shadow: inset 0 0 0 2px rgba(217,170,69,0.5);
+    }
+
+    .info-list {
+      display: grid;
+      gap: 13px;
+    }
+
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      border-bottom: 1px dashed rgba(65, 47, 27, 0.28);
+      padding-bottom: 10px;
+    }
+
+    .info-row span:first-child {
+      color: var(--muted);
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .info-row strong {
+      text-align: right;
+      color: var(--green);
+    }
+
+    .map-card {
+      min-height: 330px;
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 22% 62%, rgba(6, 61, 43, 0.18), transparent 20%),
+        radial-gradient(circle at 78% 42%, rgba(207, 111, 127, 0.18), transparent 22%),
+        linear-gradient(135deg, rgba(16, 29, 53, 0.1), rgba(217, 170, 69, 0.12));
+    }
+
+    .location {
+      position: absolute;
+      display: grid;
+      gap: 6px;
+      color: var(--green);
+      font-weight: 900;
+    }
+
+    .pakistan {
+      left: 10%;
+      bottom: 22%;
+    }
+
+    .philippines {
+      right: 9%;
+      top: 25%;
+      text-align: right;
+    }
+
+    .pin {
+      font-size: 34px;
+    }
+
+    .route-line {
+      position: absolute;
+      left: 20%;
+      right: 20%;
+      top: 49%;
+      height: 3px;
+      border-top: 3px dashed rgba(6, 61, 43, 0.45);
+      transform: rotate(-11deg);
+    }
+
+    .plane {
+      position: absolute;
+      top: 44%;
+      left: 18%;
+      font-size: 28px;
+      animation: fly 4.5s infinite ease-in-out;
+    }
+
+    @keyframes fly {
+      0% {
+        left: 18%;
+        transform: translateY(22px) rotate(10deg);
+      }
+
+      50% {
+        left: 75%;
+        transform: translateY(-28px) rotate(10deg);
+      }
+
+      100% {
+        left: 18%;
+        transform: translateY(22px) rotate(10deg);
+      }
+    }
+
+    .stamp-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .stamp {
+      min-height: 128px;
+      padding: 18px;
+      border-radius: 20px;
+      color: var(--green);
+      background:
+        linear-gradient(135deg, rgba(255,255,255,0.58), rgba(255,255,255,0.24));
+      border: 2px dashed rgba(6, 61, 43, 0.35);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 8px;
+      text-align: center;
+      transition: transform 0.25s ease, background 0.25s ease;
+    }
+
+    .stamp:hover,
+    .stamp:focus {
+      transform: rotate(-2deg) scale(1.03);
+      background: rgba(245, 216, 140, 0.42);
+      outline: none;
+    }
+
+    .stamp .emoji {
+      font-size: 30px;
+    }
+
+    .stamp small {
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    .locked {
+      opacity: 0.85;
+      filter: sepia(0.2);
+    }
+
+    .phrase-card {
+      text-align: center;
+      padding: 36px;
+    }
+
+    .phrase-main {
+      color: var(--green);
+      font-size: clamp(34px, 6vw, 62px);
+      letter-spacing: -0.04em;
+      margin-bottom: 12px;
+    }
+
+    .phrase-translation {
+      color: var(--muted);
+      font-size: 18px;
+      margin-bottom: 24px;
+    }
+
+    .envelope-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .envelope {
+      padding: 22px 18px;
+      border-radius: 20px;
+      text-align: left;
+      color: var(--cream);
+      background:
+        linear-gradient(145deg, rgba(6,61,43,0.95), rgba(16,29,53,0.9));
+      border: 1px solid rgba(217,170,69,0.42);
+      box-shadow: 0 18px 34px rgba(0,0,0,0.14);
+      transition: 0.25s ease;
+    }
+
+    .envelope:hover {
+      transform: translateY(-4px);
+    }
+
+    .envelope span {
+      display: block;
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .promise-list {
+      display: grid;
+      gap: 13px;
+      counter-reset: promises;
+    }
+
+    .promise-item {
+      counter-increment: promises;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px;
+      border-radius: 18px;
+      background: rgba(255,255,255,0.5);
+      border: 1px solid rgba(6,61,43,0.12);
+      opacity: 0;
+      transform: translateY(12px);
+    }
+
+    .promise-item.show {
+      animation: revealPromise 0.45s ease forwards;
+    }
+
+    .promise-item::before {
+      content: counter(promises);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: #1b160d;
+      font-weight: 900;
+      background: var(--gold);
+      flex: 0 0 auto;
+    }
+
+    @keyframes revealPromise {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .final-box {
+      text-align: center;
+      padding: 48px 28px;
+    }
+
+    .final-message {
+      max-width: 760px;
+      margin: 0 auto 26px;
+      color: var(--green);
+      font-size: clamp(28px, 5vw, 48px);
+      line-height: 1.12;
+      letter-spacing: -0.04em;
+      font-weight: 900;
+    }
+
+    .golden-seal {
+      width: 190px;
+      height: 190px;
+      margin: 28px auto 0;
+      border-radius: 50%;
+      display: none;
+      place-items: center;
+      text-align: center;
+      color: #291d08;
+      font-weight: 1000;
+      background:
+        radial-gradient(circle, #ffe8a4, #d9aa45 55%, #9d6e1f);
+      box-shadow:
+        0 0 40px rgba(217,170,69,0.8),
+        inset 0 0 0 8px rgba(255,255,255,0.28);
+      animation: stampSeal 0.6s ease both;
+    }
+
+    .golden-seal.show {
+      display: grid;
+    }
+
+    @keyframes stampSeal {
+      from {
+        transform: scale(2.4) rotate(-18deg);
+        opacity: 0;
+      }
+
+      to {
+        transform: scale(1) rotate(-8deg);
+        opacity: 1;
+      }
+    }
+
+    .sparkle {
+      position: fixed;
+      pointer-events: none;
+      color: var(--soft-gold);
+      font-size: 20px;
+      animation: sparkleFall 1.2s ease forwards;
+      z-index: 5;
+    }
+
+    @keyframes sparkleFall {
+      to {
+        transform: translateY(120px) rotate(180deg);
+        opacity: 0;
+      }
+    }
+
+    .nav-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .nav-actions {
+      display: flex;
+      gap: 10px;
+    }
+
+    .dots {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.32);
+    }
+
+    .dot.active {
+      background: var(--gold);
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 10;
+      background: rgba(0,0,0,0.58);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.show {
+      display: flex;
+    }
+
+    .modal {
+      width: min(620px, 100%);
+      max-height: 86vh;
+      overflow: auto;
+      padding: 28px;
+      border-radius: 26px;
+      background: var(--cream);
+      box-shadow: var(--shadow);
+      position: relative;
+    }
+
+    .modal h3 {
+      color: var(--green);
+      font-size: 28px;
+      margin-bottom: 12px;
+    }
+
+    .modal p {
+      color: var(--text);
+      line-height: 1.75;
+      white-space: pre-line;
+    }
+
+    .close-modal {
+      position: absolute;
+      right: 16px;
+      top: 14px;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      color: var(--cream);
+      background: var(--green);
+    }
+
+    @media (max-width: 760px) {
+      .app {
+        padding: 16px;
+        align-items: flex-start;
+      }
+
+      .screen {
+        min-height: auto;
+        padding: 24px 0;
+      }
+
+      .landing-card {
+        padding: 44px 24px;
+      }
+
+      .settings-panel,
+      .grid-2,
+      .identity-card,
+      .stamp-grid,
+      .envelope-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .book {
+        padding: 22px;
+        border-radius: 24px;
+      }
+
+      .identity-card {
+        gap: 16px;
+      }
+
+      .photo-frame {
+        min-height: 180px;
+      }
+
+      .map-card {
+        min-height: 290px;
+      }
+
+      .route-line {
+        left: 25%;
+        right: 25%;
+      }
+
+      .nav-row,
+      .top-bar {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="sky-effects" id="skyEffects" aria-hidden="true"></div>
+
+  <main class="app">
+    <section class="screen active" id="landingScreen">
+      <div class="landing-card">
+        <div class="landing-badge">✦ Pakistan to Philippines ✦</div>
+        <h1>Our Love Passport</h1>
+        <p>From Pakistan to the Philippines, one heartbeat at a time.</p>
+        <div class="small-note">Made with love, distance, patience, and duas.</div>
+        <button class="primary-btn" id="openLandingBtn">Open Passport</button>
       </div>
     </section>
 
-    <!-- Navigation controls -->
-    <nav class="nav-bar" aria-label="Passport page navigation">
-      <button class="btn secondary" id="prevBtn" type="button">Previous</button>
+    <section class="screen" id="coverScreen">
+      <div class="cover-wrap">
+        <button class="passport-cover" id="passportCover" aria-label="Open love passport">
+          <div class="cover-top">Republic of Us</div>
+          <div class="cover-seal">☾♡✦</div>
+          <div>
+            <h2 class="cover-title">Love<br />Passport</h2>
+          </div>
+          <div class="cover-bottom">Valid for every mile between us</div>
+        </button>
+      </div>
+    </section>
 
-      <div class="nav-center">
-        <div class="page-indicator" id="pageIndicator">Page 1 of 8</div>
-        <div class="progress-track" aria-hidden="true">
-          <div class="progress-fill" id="progressFill"></div>
+    <section class="screen" id="bookScreen">
+      <div class="passport-area">
+        <div class="top-bar">
+          <button class="settings-toggle" id="settingsToggle">Customize Passport</button>
+          <div class="page-indicator" id="pageIndicator">Page 1 of 8</div>
+        </div>
+
+        <form class="settings-panel hidden" id="settingsPanel">
+          <div class="field">
+            <label for="herName">Her name</label>
+            <input id="herName" value="[Her Name]" />
+          </div>
+
+          <div class="field">
+            <label for="myName">My name</label>
+            <input id="myName" value="[My Name]" />
+          </div>
+
+          <div class="field">
+            <label for="nickname">Nickname</label>
+            <input id="nickname" value="Meri jaan" />
+          </div>
+
+          <div class="field">
+            <label for="anniversary">Anniversary date</label>
+            <input id="anniversary" value="Our special day" />
+          </div>
+
+          <div class="field">
+            <label for="myCountry">My country</label>
+            <input id="myCountry" value="Pakistan" />
+          </div>
+
+          <div class="field">
+            <label for="herCountry">Her country</label>
+            <input id="herCountry" value="Philippines" />
+          </div>
+        </form>
+
+        <div class="book" id="book">
+          <article class="passport-page active">
+            <h2 class="page-title">Identity Page</h2>
+            <p class="page-subtitle">
+              Every passport has an identity. This one belongs to the woman who makes distance feel temporary and love feel steady.
+            </p>
+
+            <div class="identity-card paper-card">
+              <div class="photo-frame" id="initialsFrame">HN</div>
+
+              <div class="info-list">
+                <div class="info-row">
+                  <span>Passport holder</span>
+                  <strong data-person="herName">[Her Name]</strong>
+                </div>
+
+                <div class="info-row">
+                  <span>Issued by</span>
+                  <strong>His Heart, <span data-person="myCountry">Pakistan</span></strong>
+                </div>
+
+                <div class="info-row">
+                  <span>Nationality</span>
+                  <strong>Queen of My World</strong>
+                </div>
+
+                <div class="info-row">
+                  <span>Destination</span>
+                  <strong>Forever</strong>
+                </div>
+
+                <div class="info-row">
+                  <span>Passport No.</span>
+                  <strong id="passportNumber">LOVE-000000</strong>
+                </div>
+
+                <div class="info-row">
+                  <span>Anniversary</span>
+                  <strong data-person="anniversary">Our special day</strong>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="passport-page">
+            <h2 class="page-title">Distance Page</h2>
+            <p class="page-subtitle">
+              The map may show two countries, two clocks, and many miles. But my heart still travels the same road every day: from me to you.
+            </p>
+
+            <div class="paper-card map-card">
+              <div class="location pakistan">
+                <div class="pin">📍</div>
+                <div data-person="myCountry">Pakistan</div>
+              </div>
+
+              <div class="route-line"></div>
+              <div class="plane">💌</div>
+
+              <div class="location philippines">
+                <div class="pin">📍</div>
+                <div data-person="herCountry">Philippines</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="passport-page">
+            <h2 class="page-title">Cultural Stamp Page</h2>
+            <p class="page-subtitle">
+              Two cultures, two homes, and one soft place where our hearts meet with respect, warmth, and curiosity.
+            </p>
+
+            <div class="stamp-grid">
+              <button class="stamp" data-message="One day, I want to make chai for you slowly, not because it is special, but because you are.">
+                <span class="emoji">☕</span>
+                <strong>Pakistan Chai</strong>
+                <small>Click to stamp</small>
+              </button>
+
+              <button class="stamp" data-message="I want to learn the food you love, the words you use, and the little details that make home feel like home to you.">
+                <span class="emoji">🍲</span>
+                <strong>Philippines Adobo</strong>
+                <small>Click to stamp</small>
+              </button>
+
+              <button class="stamp" data-message="May every dua I make for us carry patience, loyalty, and peace.">
+                <span class="emoji">🌙</span>
+                <strong>Moonlit Duas</strong>
+                <small>Click to stamp</small>
+              </button>
+
+              <button class="stamp" data-message="Your language, your stories, and your world matter to me. Loving you also means learning you.">
+                <span class="emoji">🗣️</span>
+                <strong>Urdu + Tagalog</strong>
+                <small>Click to stamp</small>
+              </button>
+
+              <button class="stamp" data-message="I imagine a warm sunset, your hand in mine, and a silence that feels safe.">
+                <span class="emoji">🌅</span>
+                <strong>Island Sunset</strong>
+                <small>Click to stamp</small>
+              </button>
+
+              <button class="stamp" data-message="Mehndi, colors, laughter, family, and the kind of joy we will remember for years.">
+                <span class="emoji">🌿</span>
+                <strong>Mehndi Dreams</strong>
+                <small>Click to stamp</small>
+              </button>
+            </div>
+          </article>
+
+          <article class="passport-page">
+            <h2 class="page-title">Urdu + Tagalog Love Phrases</h2>
+            <p class="page-subtitle">
+              Some words are small, but when they are said with sincerity, they can carry a whole heart.
+            </p>
+
+            <div class="paper-card phrase-card">
+              <div class="phrase-main" id="phraseMain">Meri jaan</div>
+              <div class="phrase-translation" id="phraseTranslation">My life / my beloved</div>
+              <button class="primary-btn" id="randomPhraseBtn">Show Another Phrase</button>
+            </div>
+          </article>
+
+          <article class="passport-page">
+            <h2 class="page-title">Open When Letters</h2>
+            <p class="page-subtitle">
+              For the moments when distance feels louder than usual, open one letter and let it remind you that I am still here.
+            </p>
+
+            <div class="envelope-grid">
+              <button class="envelope" data-letter="miss"><span>✉️</span>Open when you miss me</button>
+              <button class="envelope" data-letter="alone"><span>✉️</span>Open when you feel alone</button>
+              <button class="envelope" data-letter="morning"><span>✉️</span>Open when you wake up</button>
+              <button class="envelope" data-letter="argue"><span>✉️</span>Open when we argue</button>
+              <button class="envelope" data-letter="reassure"><span>✉️</span>Open when you need reassurance</button>
+              <button class="envelope" data-letter="future"><span>✉️</span>Open when you imagine our future</button>
+            </div>
+          </article>
+
+          <article class="passport-page">
+            <h2 class="page-title">Future Stamps</h2>
+            <p class="page-subtitle">
+              These stamps are not missing. They are waiting for the day we finally live these memories for real.
+            </p>
+
+            <div class="stamp-grid">
+              <button class="stamp locked" data-message="This stamp is waiting for the day we have our first airport hug.">
+                <span class="emoji">🔒</span>
+                <strong>First airport hug</strong>
+                <small>Locked memory</small>
+              </button>
+
+              <button class="stamp locked" data-message="This stamp is waiting for our first meal together. No screen, no distance, just us.">
+                <span class="emoji">🔒</span>
+                <strong>First meal together</strong>
+                <small>Locked memory</small>
+              </button>
+
+              <button class="stamp locked" data-message="This stamp is waiting for our first walk together, even if it is somewhere simple.">
+                <span class="emoji">🔒</span>
+                <strong>First walk together</strong>
+                <small>Locked memory</small>
+              </button>
+
+              <button class="stamp locked" data-message="This stamp is waiting for our first Eid together, with peace, family, and gratitude.">
+                <span class="emoji">🔒</span>
+                <strong>First Eid together</strong>
+                <small>Locked memory</small>
+              </button>
+
+              <button class="stamp locked" data-message="This stamp is waiting for our first Philippines sunset together.">
+                <span class="emoji">🔒</span>
+                <strong>First Philippines sunset</strong>
+                <small>Locked memory</small>
+              </button>
+
+              <button class="stamp locked" data-message="This stamp is waiting for the day I share Pakistan chai with you in person.">
+                <span class="emoji">🔒</span>
+                <strong>First Pakistan chai</strong>
+                <small>Locked memory</small>
+              </button>
+            </div>
+          </article>
+
+          <article class="passport-page">
+            <h2 class="page-title">Promise Page</h2>
+            <p class="page-subtitle">
+              Love is not only what we feel. It is also what we practice, especially when distance asks us to be patient.
+            </p>
+
+            <div class="promise-list" id="promiseList">
+              <div class="promise-item"><strong>Patience</strong> — I will not rush what deserves care.</div>
+              <div class="promise-item"><strong>Loyalty</strong> — I will protect the trust between us.</div>
+              <div class="promise-item"><strong>Communication</strong> — I will speak honestly and listen gently.</div>
+              <div class="promise-item"><strong>Respect</strong> — I will honor your feelings, culture, and boundaries.</div>
+              <div class="promise-item"><strong>Effort</strong> — I will keep showing up, even on ordinary days.</div>
+              <div class="promise-item"><strong>Faith</strong> — I will make dua for us with a clean heart.</div>
+              <div class="promise-item"><strong>Choosing you</strong> — I will choose you with intention, not habit.</div>
+            </div>
+          </article>
+
+          <article class="passport-page">
+            <div class="final-box">
+              <h2 class="page-title">Final Page</h2>
+              <p class="final-message">
+                No matter how many borders, time zones, or miles stand between us, my heart still knows exactly where home is.
+              </p>
+              <button class="primary-btn" id="sealBtn">Seal This Passport</button>
+              <div class="golden-seal" id="goldenSeal">Valid<br />until<br />forever</div>
+            </div>
+          </article>
+        </div>
+
+        <div class="nav-row">
+          <div class="dots" id="dots"></div>
+
+          <div class="nav-actions">
+            <button class="nav-btn" id="prevBtn">Previous</button>
+            <button class="nav-btn" id="nextBtn">Next</button>
+          </div>
         </div>
       </div>
+    </section>
+  </main>
 
-      <button class="btn secondary" id="nextBtn" type="button">Next</button>
-    </nav>
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <button class="close-modal" id="closeModal" aria-label="Close modal">×</button>
+      <h3 id="modalTitle">A little message</h3>
+      <p id="modalText"></p>
+    </div>
   </div>
-</section>
+
+  <script>
+    var landingScreen = document.getElementById("landingScreen");
+    var coverScreen = document.getElementById("coverScreen");
+    var bookScreen = document.getElementById("bookScreen");
+
+    var openLandingBtn = document.getElementById("openLandingBtn");
+    var passportCover = document.getElementById("passportCover");
+
+    openLandingBtn.addEventListener("click", function () {
+      landingScreen.classList.remove("active");
+      coverScreen.classList.add("active");
+    });
+
+    passportCover.addEventListener("click", function () {
+      coverScreen.classList.remove("active");
+      bookScreen.classList.add("active");
+      updatePage();
+    });
+
+    var pages = document.querySelectorAll(".passport-page");
+    var pageIndicator = document.getElementById("pageIndicator");
+    var prevBtn = document.getElementById("prevBtn");
+    var nextBtn = document.getElementById("nextBtn");
+    var dots = document.getElementById("dots");
+
+    var currentPage = 0;
+
+    pages.forEach(function (_, index) {
+      var dot = document.createElement("span");
+      dot.className = "dot";
+      dot.setAttribute("aria-label", "Page " + (index + 1));
+      dots.appendChild(dot);
+    });
+
+    function updatePage() {
+      pages.forEach(function (page, index) {
+        page.classList.toggle("active", index === currentPage);
+      });
+
+      document.querySelectorAll(".dot").forEach(function (dot, index) {
+        dot.classList.toggle("active", index === currentPage);
+      });
+
+      pageIndicator.textContent = "Page " + (currentPage + 1) + " of " + pages.length;
+
+      prevBtn.disabled = currentPage === 0;
+      nextBtn.disabled = currentPage === pages.length - 1;
+
+      if (currentPage === 6) {
+        animatePromises();
+      }
+    }
+
+    function nextPage() {
+      if (currentPage < pages.length - 1) {
+        currentPage++;
+        updatePage();
+      }
+    }
+
+    function prevPage() {
+      if (currentPage > 0) {
+        currentPage--;
+        updatePage();
+      }
+    }
+
+    nextBtn.addEventListener("click", nextPage);
+    prevBtn.addEventListener("click", prevPage);
+
+    document.addEventListener("keydown", function (event) {
+      if (!bookScreen.classList.contains("active")) return;
+
+      if (event.key === "ArrowRight") nextPage();
+      if (event.key === "ArrowLeft") prevPage();
+      if (event.key === "Escape") closeModal();
+    });
+
+    var startX = 0;
+    var book = document.getElementById("book");
+
+    book.addEventListener("touchstart", function (event) {
+      startX = event.touches[0].clientX;
+    });
+
+    book.addEventListener("touchend", function (event) {
+      var endX = event.changedTouches[0].clientX;
+      var difference = startX - endX;
+
+      if (Math.abs(difference) > 50) {
+        if (difference > 0) nextPage();
+        else prevPage();
+      }
+    });
+
+    var settingsToggle = document.getElementById("settingsToggle");
+    var settingsPanel = document.getElementById("settingsPanel");
+
+    var fields = {
+      herName: document.getElementById("herName"),
+      myName: document.getElementById("myName"),
+      nickname: document.getElementById("nickname"),
+      anniversary: document.getElementById("anniversary"),
+      myCountry: document.getElementById("myCountry"),
+      herCountry: document.getElementById("herCountry")
+    };
+
+    settingsToggle.addEventListener("click", function () {
+      settingsPanel.classList.toggle("hidden");
+    });
+
+    function saveSettings() {
+      var data = {};
+
+      Object.keys(fields).forEach(function (key) {
+        data[key] = fields[key].value;
+      });
+
+      localStorage.setItem("lovePassportSettings", JSON.stringify(data));
+      applySettings(data);
+    }
+
+    function loadSettings() {
+      var saved = localStorage.getItem("lovePassportSettings");
+
+      if (!saved) {
+        saveSettings();
+        return;
+      }
+
+      var data = JSON.parse(saved);
+
+      Object.keys(fields).forEach(function (key) {
+        if (data[key]) fields[key].value = data[key];
+      });
+
+      applySettings(data);
+    }
+
+    function applySettings(data) {
+      Object.keys(data).forEach(function (key) {
+        document.querySelectorAll('[data-person="' + key + '"]').forEach(function (element) {
+          element.textContent = data[key];
+        });
+      });
+
+      updateInitials(data.herName || "[Her Name]");
+    }
+
+    function updateInitials(name) {
+      var cleanName = name.replace(/\[|\]/g, "").trim();
+      var parts = cleanName.split(/\s+/);
+      var initials = "HN";
+
+      if (cleanName) {
+        initials = parts.slice(0, 2).map(function (part) {
+          return part.charAt(0).toUpperCase();
+        }).join("");
+      }
+
+      document.getElementById("initialsFrame").textContent = initials;
+    }
+
+    Object.keys(fields).forEach(function (key) {
+      fields[key].addEventListener("input", saveSettings);
+    });
+
+    function createPassportNumber() {
+      var savedNumber = localStorage.getItem("lovePassportNumber");
+
+      if (savedNumber) {
+        document.getElementById("passportNumber").textContent = savedNumber;
+        return;
+      }
+
+      var number = "LOVE-" + Math.floor(100000 + Math.random() * 900000);
+      localStorage.setItem("lovePassportNumber", number);
+      document.getElementById("passportNumber").textContent = number;
+    }
+
+    var modalBackdrop = document.getElementById("modalBackdrop");
+    var modalTitle = document.getElementById("modalTitle");
+    var modalText = document.getElementById("modalText");
+    var closeModalBtn = document.getElementById("closeModal");
+
+    function openModal(title, text) {
+      modalTitle.textContent = title;
+      modalText.textContent = text;
+      modalBackdrop.classList.add("show");
+      closeModalBtn.focus();
+    }
+
+    function closeModal() {
+      modalBackdrop.classList.remove("show");
+    }
+
+    closeModalBtn.addEventListener("click", closeModal);
+
+    modalBackdrop.addEventListener("click", function (event) {
+      if (event.target === modalBackdrop) closeModal();
+    });
+
+    document.querySelectorAll(".stamp").forEach(function (stamp) {
+      stamp.addEventListener("click", function () {
+        openModal("Stamped with love", stamp.getAttribute("data-message"));
+      });
+    });
+
+    var phrases = [
+      {
+        text: "Meri jaan",
+        translation: "My life / my beloved"
+      },
+      {
+        text: "Tum meri dua ho",
+        translation: "You are my prayer"
+      },
+      {
+        text: "Mahal kita",
+        translation: "I love you"
+      },
+      {
+        text: "Ikaw ang pahinga ko",
+        translation: "You are my rest"
+      }
+    ];
+
+    var phraseMain = document.getElementById("phraseMain");
+    var phraseTranslation = document.getElementById("phraseTranslation");
+    var randomPhraseBtn = document.getElementById("randomPhraseBtn");
+
+    randomPhraseBtn.addEventListener("click", function () {
+      var randomIndex = Math.floor(Math.random() * phrases.length);
+      phraseMain.textContent = phrases[randomIndex].text;
+      phraseTranslation.textContent = phrases[randomIndex].translation;
+    });
+
+    var letters = {
+      miss:
+        "My love,\n\nIf you are missing me right now, I hope you remember that I miss you too in quiet ways. I miss your presence in the middle of ordinary moments. I miss telling you small things without waiting for the right time zone. I miss the comfort of knowing you are close.\n\nBut even from far away, you are still part of my day. You are in my thoughts, in my plans, and in the patience I keep choosing. This distance is not empty. It is full of hope, effort, and the future we are slowly walking toward.",
+
+      alone:
+        "My love,\n\nIf today feels lonely, please breathe slowly and remember that being apart does not mean being unloved. I may not be beside you physically, but I am still with you in the way I care, the way I listen, and the way I keep choosing us.\n\nYou do not have to be strong every minute. Some days can be heavy. On those days, let this letter hold a small piece of my heart for you. You are not a burden. You are loved gently, seriously, and consistently.",
+
+      morning:
+        "Good morning, my love.\n\nI hope your day begins softly. Before the world asks too much from you, I hope you remember that someone in Pakistan is grateful that you exist. I hope you eat well, smile at least once for yourself, and move through the day knowing you are deeply valued.\n\nMay today be kind to you. And if it is not, I will still be here when you need me.",
+
+      argue:
+        "My love,\n\nIf we argued, I want you to know that one difficult conversation does not erase what we are building. I do not want pride to become louder than love. I want us to learn how to understand each other better, even when emotions are high.\n\nI may need time to calm down sometimes, and you may need the same. But my goal is never to win against you. My goal is to protect us, speak honestly, and come back with respect.",
+
+      reassure:
+        "My love,\n\nYou are not someone I take lightly. I know distance can create doubts, and silence can sometimes feel bigger than it is. But please know this: my care for you is not temporary.\n\nI choose you with intention. Not only when things are easy, not only when the mood is romantic, but also in the normal days, the busy days, and the days that require patience. You matter to me more than words can fully explain.",
+
+      future:
+        "My love,\n\nWhen you imagine our future, I hope you see something peaceful. Not perfect, not unrealistic, but real. A life where we keep learning each other, supporting each other, laughing over simple things, and making space for both of our cultures and families.\n\nI imagine our first airport hug, our first meal together, and the quiet comfort of finally being in the same place. Until then, I will keep building myself, caring for us, and waiting with purpose."
+    };
+
+    document.querySelectorAll(".envelope").forEach(function (button) {
+      button.addEventListener("click", function () {
+        var key = button.getAttribute("data-letter");
+        openModal(button.textContent.replace("✉️", "").trim(), letters[key]);
+      });
+    });
+
+    function animatePromises() {
+      var promises = document.querySelectorAll(".promise-item");
+
+      promises.forEach(function (item, index) {
+        setTimeout(function () {
+          item.classList.add("show");
+        }, index * 180);
+      });
+    }
+
+    var sealBtn = document.getElementById("sealBtn");
+    var goldenSeal = document.getElementById("goldenSeal");
+
+    sealBtn.addEventListener("click", function () {
+      goldenSeal.classList.add("show");
+      createSparkles();
+    });
+
+    function createSparkles() {
+      for (var i = 0; i < 34; i++) {
+        var sparkle = document.createElement("div");
+        sparkle.className = "sparkle";
+        sparkle.textContent = "✦";
+        sparkle.style.left = Math.random() * 100 + "vw";
+        sparkle.style.top = Math.random() * 55 + "vh";
+        sparkle.style.animationDelay = Math.random() * 0.5 + "s";
+        document.body.appendChild(sparkle);
+
+        setTimeout(function () {
+          if (sparkle.parentNode) sparkle.parentNode.removeChild(sparkle);
+        }, 1600);
+      }
+    }
+
+    function createBackgroundEffects() {
+      var sky = document.getElementById("skyEffects");
+
+      for (var i = 0; i < 55; i++) {
+        var star = document.createElement("span");
+        star.className = "star";
+        star.style.left = Math.random() * 100 + "%";
+        star.style.top = Math.random() * 100 + "%";
+        star.style.animationDelay = Math.random() * 4 + "s";
+        sky.appendChild(star);
+      }
+
+      for (var j = 0; j < 18; j++) {
+        var heart = document.createElement("span");
+        heart.className = "heart";
+        heart.textContent = "♡";
+        heart.style.left = Math.random() * 100 + "%";
+        heart.style.animationDelay = Math.random() * 9 + "s";
+        heart.style.fontSize = 12 + Math.random() * 18 + "px";
+        sky.appendChild(heart);
+      }
+    }
+
+    createBackgroundEffects();
+    createPassportNumber();
+    loadSettings();
+    updatePage();
+  </script>
+</body>
+</html>
